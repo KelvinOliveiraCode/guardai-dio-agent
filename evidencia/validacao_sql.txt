@@ -1,0 +1,5 @@
+SQL montado por concatenacao: SELECT * FROM usuarios WHERE usuario = 'ana' AND senha = 'qualquer' OR '1' = '1'
+Resultado com concatenacao: ('ana', 'senha123')
+Resultado com parametros: None
+Autenticacao burlada pela concatenacao: True
+Autenticacao burlada pelos parametros: False
